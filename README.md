@@ -21,46 +21,49 @@ Me considero una persona responsable y analítica, con facilidad para trabajar e
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java&theme=dark" title="Java" alt="Java" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=spring&theme=dark" title="Spring Boot" alt="Spring Boot" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=hibernate&theme=dark" title="Hibernate" alt="Hibernate" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" alt="Python" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=django&theme=dark" title="Django" alt="Django" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=javascript&theme=dark" title="JavaScript" alt="JavaScript" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=angular&theme=dark" title="Angular" alt="Angular" width="48" height="48" />
+<a href="https://www.java.com" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" width="48" height="48" /></a>
+<a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" width="48" height="48" /></a>
+<a href="https://hibernate.org" title="Hibernate"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" alt="Hibernate" width="48" height="48" /></a>
+<a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="48" height="48" /></a>
+<a href="https://www.djangoproject.com" title="Django"><img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" width="48" height="48" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript" width="48" height="48" /></a>
+<a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="48" height="48" /></a>
+<a href="https://angular.dev" title="Angular"><img src="https://skillicons.dev/icons?i=angular&theme=dark" alt="Angular" width="48" height="48" /></a>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS" alt="CSS" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" title="Bootstrap" alt="Bootstrap" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=android&theme=dark" title="Android" alt="Android" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="MySQL" alt="MySQL" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=postgresql&theme=dark" title="PostgreSQL" alt="PostgreSQL" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" title="MongoDB" alt="MongoDB" width="48" height="48" />
+<a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="48" height="48" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" width="48" height="48" /></a>
+<a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" width="48" height="48" /></a>
+<a href="https://developer.android.com" title="Android"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="48" height="48" /></a>
+<a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="48" height="48" /></a>
+<a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgresql&theme=dark" alt="PostgreSQL" width="48" height="48" /></a>
+<a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" width="48" height="48" /></a>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=azure&theme=dark" title="Azure" alt="Azure" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=aws&theme=dark" title="AWS" alt="AWS" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=grafana&theme=dark" title="Grafana" alt="Grafana" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=gitlab&theme=dark" title="GitLab" alt="GitLab" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" title="Bitbucket" alt="Bitbucket" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=jenkins&theme=dark" title="Jenkins" alt="Jenkins" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="Visual Studio Code" alt="Visual Studio Code" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=idea&theme=dark" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="48" height="48" />
-<img src="https://skillicons.dev/icons?i=eclipse&theme=dark" title="Eclipse" alt="Eclipse" width="48" height="48" />
+<a href="https://azure.microsoft.com" title="Azure"><img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" width="48" height="48" /></a>
+<a href="https://aws.amazon.com" title="AWS"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" width="48" height="48" /></a>
+<a href="https://grafana.com" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Grafana" width="48" height="48" /></a>
+<a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="48" height="48" /></a>
+<a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="48" height="48" /></a>
+<a href="https://about.gitlab.com" title="GitLab"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" alt="GitLab" width="48" height="48" /></a>
+<a href="https://bitbucket.org" title="Bitbucket"><img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" alt="Bitbucket" width="48" height="48" /></a>
+<a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" width="48" height="48" /></a>
+<a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" width="48" height="48" /></a>
+<a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" alt="IntelliJ IDEA" width="48" height="48" /></a>
+<a href="https://www.eclipse.org" title="Eclipse"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" alt="Eclipse" width="48" height="48" /></a>
 
 </div>
+
+<br>
+<br>
 
 <table>
   <thead>
     <tr>
-      <th bgcolor="#000000"><font color="#FFFFFF">Área</font></th>
-      <th bgcolor="#000000"><font color="#FFFFFF">Stack</font></th>
+      <th align="left"><img src="https://img.shields.io/badge/Área-000000?style=for-the-badge" alt="Área" /></th>
+      <th align="left"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
     </tr>
   </thead>
   <tbody>
@@ -112,9 +115,9 @@ Servicios y APIs con Java y Spring.
 <table>
   <thead>
     <tr>
-      <th bgcolor="#000000"><font color="#FFFFFF">Proyecto</font></th>
-      <th bgcolor="#000000"><font color="#FFFFFF">Qué resuelve</font></th>
-      <th bgcolor="#000000"><font color="#FFFFFF">Stack</font></th>
+      <th align="left"><img src="https://img.shields.io/badge/Proyecto-000000?style=for-the-badge" alt="Proyecto" /></th>
+      <th align="left"><img src="https://img.shields.io/badge/Qué_resuelve-000000?style=for-the-badge" alt="Qué resuelve" /></th>
+      <th align="left"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
     </tr>
   </thead>
   <tbody>
@@ -153,9 +156,9 @@ Interfaces web publicadas en GitHub.
 <table>
   <thead>
     <tr>
-      <th bgcolor="#000000"><font color="#FFFFFF">Proyecto</font></th>
-      <th bgcolor="#000000"><font color="#FFFFFF">Qué resuelve</font></th>
-      <th bgcolor="#000000"><font color="#FFFFFF">Stack</font></th>
+      <th align="left"><img src="https://img.shields.io/badge/Proyecto-000000?style=for-the-badge" alt="Proyecto" /></th>
+      <th align="left"><img src="https://img.shields.io/badge/Qué_resuelve-000000?style=for-the-badge" alt="Qué resuelve" /></th>
+      <th align="left"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
     </tr>
   </thead>
   <tbody>
