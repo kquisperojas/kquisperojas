@@ -40,7 +40,6 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 ## Tecnologías
 
 <div align="center">
-<a href="https://www.java.com" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="72" height="72" /></a>
 <a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" width="48" height="48" /></a>
 <a href="https://hibernate.org" title="Hibernate"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" alt="Hibernate" width="48" height="48" /></a>
 <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="48" height="48" /></a>
@@ -53,6 +52,11 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" width="48" height="48" /></a>
 <a href="https://developer.android.com" title="Android"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="48" height="48" /></a>
 <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="48" height="48" /></a>
+
+<br>
+<a href="https://www.java.com" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="96" height="96" /></a>
+<br>
+
 <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgresql&theme=dark" alt="PostgreSQL" width="48" height="48" /></a>
 <a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" width="48" height="48" /></a>
 <a href="https://azure.microsoft.com" title="Azure"><img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" width="48" height="48" /></a>
