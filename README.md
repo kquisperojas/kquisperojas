@@ -40,132 +40,86 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 ## Tecnologías
 
 <div align="center">
-<a href="https://www.java.com" title="Java" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" width="48" height="48" /></a>
-<a href="https://spring.io/projects/spring-boot" title="Spring Boot" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" width="48" height="48" /></a>
-<a href="https://hibernate.org" title="Hibernate" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" alt="Hibernate" width="48" height="48" /></a>
-<a href="https://www.python.org" title="Python" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="48" height="48" /></a>
-<a href="https://www.djangoproject.com" title="Django" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" width="48" height="48" /></a>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript" width="48" height="48" /></a>
-<a href="https://nodejs.org" title="Node.js" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="48" height="48" /></a>
-<a href="https://angular.dev" title="Angular" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=angular&theme=dark" alt="Angular" width="48" height="48" /></a>
-<a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="48" height="48" /></a>
-<a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" width="48" height="48" /></a>
-<a href="https://getbootstrap.com" title="Bootstrap" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" width="48" height="48" /></a>
-<a href="https://developer.android.com" title="Android" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="48" height="48" /></a>
-<a href="https://www.mysql.com" title="MySQL" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="48" height="48" /></a>
-<a href="https://www.postgresql.org" title="PostgreSQL" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=postgresql&theme=dark" alt="PostgreSQL" width="48" height="48" /></a>
-<a href="https://www.mongodb.com" title="MongoDB" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" width="48" height="48" /></a>
-<a href="https://azure.microsoft.com" title="Azure" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" width="48" height="48" /></a>
-<a href="https://aws.amazon.com" title="AWS" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" width="48" height="48" /></a>
-<a href="https://grafana.com" title="Grafana" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Grafana" width="48" height="48" /></a>
-<a href="https://git-scm.com" title="Git" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="48" height="48" /></a>
-<a href="https://github.com" title="GitHub" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="48" height="48" /></a>
-<a href="https://about.gitlab.com" title="GitLab" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" alt="GitLab" width="48" height="48" /></a>
-<a href="https://bitbucket.org" title="Bitbucket" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" alt="Bitbucket" width="48" height="48" /></a>
-<a href="https://www.jenkins.io" title="Jenkins" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" width="48" height="48" /></a>
-<a href="https://code.visualstudio.com" title="Visual Studio Code" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" width="48" height="48" /></a>
-<a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=idea&theme=dark" alt="IntelliJ IDEA" width="48" height="48" /></a>
-<a href="https://www.eclipse.org" title="Eclipse" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" alt="Eclipse" width="48" height="48" /></a>
+
+[![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com)
+[![Spring Boot](https://skillicons.dev/icons?i=spring&theme=dark)](https://spring.io/projects/spring-boot)
+[![Hibernate](https://skillicons.dev/icons?i=hibernate&theme=dark)](https://hibernate.org)
+[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org)
+[![Django](https://skillicons.dev/icons?i=django&theme=dark)](https://www.djangoproject.com)
+[![JavaScript](https://skillicons.dev/icons?i=javascript&theme=dark)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org)
+[![Angular](https://skillicons.dev/icons?i=angular&theme=dark)](https://angular.dev)
+[![HTML5](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/docs/Web/CSS)
+[![Bootstrap](https://skillicons.dev/icons?i=bootstrap&theme=dark)](https://getbootstrap.com)
+[![Android](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg)](https://developer.android.com)
+[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgresql&theme=dark)](https://www.postgresql.org)
+[![MongoDB](https://skillicons.dev/icons?i=mongodb&theme=dark)](https://www.mongodb.com)
+[![Azure](https://skillicons.dev/icons?i=azure&theme=dark)](https://azure.microsoft.com)
+[![AWS](https://skillicons.dev/icons?i=aws&theme=dark)](https://aws.amazon.com)
+[![Grafana](https://skillicons.dev/icons?i=grafana&theme=dark)](https://grafana.com)
+[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com)
+[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com)
+[![GitLab](https://skillicons.dev/icons?i=gitlab&theme=dark)](https://about.gitlab.com)
+[![Bitbucket](https://skillicons.dev/icons?i=bitbucket&theme=dark)](https://bitbucket.org)
+[![Jenkins](https://skillicons.dev/icons?i=jenkins&theme=dark)](https://www.jenkins.io)
+[![Visual Studio Code](https://skillicons.dev/icons?i=vscode&theme=dark)](https://code.visualstudio.com)
+[![IntelliJ IDEA](https://skillicons.dev/icons?i=idea&theme=dark)](https://www.jetbrains.com/idea/)
+[![Eclipse](https://skillicons.dev/icons?i=eclipse&theme=dark)](https://www.eclipse.org)
+
 </div>
 
 <br>
 
 <table width="100%">
   <tr>
-    <th width="28%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Área</font></th>
-    <th width="72%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
+    <th width="28%" align="left" bgcolor="#1F6FEB"><font color="#FFFFFF">Área</font></th>
+    <th width="72%" align="left" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Lenguajes-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Lenguajes" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
+    <td><b>Lenguajes</b></td>
+    <td>Java · Python · JavaScript</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Frameworks-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Frameworks" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
-      <img src="https://img.shields.io/badge/WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="WebFlux" />
-      <img src="https://img.shields.io/badge/RxJava-B7178C?style=flat-square" alt="RxJava" />
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
-    </td>
+    <td><b>Frameworks y librerías</b></td>
+    <td>Spring Boot · Hibernate · WebFlux · RxJava · Django · Node.js · Angular</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-    </td>
+    <td><b>Frontend</b></td>
+    <td>HTML5 · CSS · Bootstrap</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Móvil-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Móvil" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-    </td>
+    <td><b>Móvil</b></td>
+    <td>Android</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Bases_de_datos-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Bases de datos" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-    </td>
+    <td><b>Bases de datos</b></td>
+    <td>SQL Server · MySQL · PostgreSQL · MongoDB</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Servidores-D22128?style=for-the-badge&logo=apachetomcat&logoColor=white" alt="Servidores" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" />
-      <img src="https://img.shields.io/badge/WildFly-1A1A1A?style=flat-square" alt="WildFly" />
-      <img src="https://img.shields.io/badge/Open_Liberty-253C7B?style=flat-square" alt="Open Liberty" />
-    </td>
+    <td><b>Servidores de aplicaciones</b></td>
+    <td>Apache Tomcat · WildFly · Open Liberty</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Nube_y_CI/CD-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Nube y CI/CD" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
-    </td>
+    <td><b>Nube y CI/CD</b></td>
+    <td>Azure · AWS · Jenkins</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Calidad-4B32C3?style=for-the-badge&logo=sonarqube&logoColor=white" alt="Calidad" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
-      <img src="https://img.shields.io/badge/Fortify-E74C3C?style=flat-square" alt="Fortify" />
-      <img src="https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white" alt="Dynatrace" />
-      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-    </td>
+    <td><b>Calidad y monitoreo</b></td>
+    <td>SonarQube · Fortify · Dynatrace · Grafana</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Versionado-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Versionado" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" />
-      <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket" />
-    </td>
+    <td><b>Control de versiones</b></td>
+    <td>Git · GitHub · GitLab · Bitbucket</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/IDEs-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IDEs" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-      <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse" />
-      <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white" alt="NetBeans" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-    </td>
+    <td><b>IDEs</b></td>
+    <td>IntelliJ IDEA · Eclipse · NetBeans · Visual Studio Code</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Modelado-455A64?style=for-the-badge" alt="Modelado" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/UML-455A64?style=flat-square" alt="UML" />
-    </td>
+    <td><b>Modelado</b></td>
+    <td>UML</td>
   </tr>
 </table>
 
