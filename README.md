@@ -40,34 +40,32 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 ## Tecnologías
 
 <div align="center">
-
-[![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com)
-[![Spring Boot](https://skillicons.dev/icons?i=spring&theme=dark)](https://spring.io/projects/spring-boot)
-[![Hibernate](https://skillicons.dev/icons?i=hibernate&theme=dark)](https://hibernate.org)
-[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org)
-[![Django](https://skillicons.dev/icons?i=django&theme=dark)](https://www.djangoproject.com)
-[![JavaScript](https://skillicons.dev/icons?i=javascript&theme=dark)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org)
-[![Angular](https://skillicons.dev/icons?i=angular&theme=dark)](https://angular.dev)
-[![HTML5](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/docs/Web/CSS)
-[![Bootstrap](https://skillicons.dev/icons?i=bootstrap&theme=dark)](https://getbootstrap.com)
-[![Android](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg)](https://developer.android.com)
-[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com)
-[![PostgreSQL](https://skillicons.dev/icons?i=postgresql&theme=dark)](https://www.postgresql.org)
-[![MongoDB](https://skillicons.dev/icons?i=mongodb&theme=dark)](https://www.mongodb.com)
-[![Azure](https://skillicons.dev/icons?i=azure&theme=dark)](https://azure.microsoft.com)
-[![AWS](https://skillicons.dev/icons?i=aws&theme=dark)](https://aws.amazon.com)
-[![Grafana](https://skillicons.dev/icons?i=grafana&theme=dark)](https://grafana.com)
-[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com)
-[![GitLab](https://skillicons.dev/icons?i=gitlab&theme=dark)](https://about.gitlab.com)
-[![Bitbucket](https://skillicons.dev/icons?i=bitbucket&theme=dark)](https://bitbucket.org)
-[![Jenkins](https://skillicons.dev/icons?i=jenkins&theme=dark)](https://www.jenkins.io)
-[![Visual Studio Code](https://skillicons.dev/icons?i=vscode&theme=dark)](https://code.visualstudio.com)
-[![IntelliJ IDEA](https://skillicons.dev/icons?i=idea&theme=dark)](https://www.jetbrains.com/idea/)
-[![Eclipse](https://skillicons.dev/icons?i=eclipse&theme=dark)](https://www.eclipse.org)
-
+<a href="https://www.java.com" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="72" height="72" /></a>
+<a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" width="48" height="48" /></a>
+<a href="https://hibernate.org" title="Hibernate"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" alt="Hibernate" width="48" height="48" /></a>
+<a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="48" height="48" /></a>
+<a href="https://www.djangoproject.com" title="Django"><img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" width="48" height="48" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript" width="48" height="48" /></a>
+<a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="48" height="48" /></a>
+<a href="https://angular.dev" title="Angular"><img src="https://skillicons.dev/icons?i=angular&theme=dark" alt="Angular" width="48" height="48" /></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="48" height="48" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" width="48" height="48" /></a>
+<a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" width="48" height="48" /></a>
+<a href="https://developer.android.com" title="Android"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="48" height="48" /></a>
+<a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="48" height="48" /></a>
+<a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgresql&theme=dark" alt="PostgreSQL" width="48" height="48" /></a>
+<a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" width="48" height="48" /></a>
+<a href="https://azure.microsoft.com" title="Azure"><img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" width="48" height="48" /></a>
+<a href="https://aws.amazon.com" title="AWS"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" width="48" height="48" /></a>
+<a href="https://grafana.com" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Grafana" width="48" height="48" /></a>
+<a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="48" height="48" /></a>
+<a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="48" height="48" /></a>
+<a href="https://about.gitlab.com" title="GitLab"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" alt="GitLab" width="48" height="48" /></a>
+<a href="https://bitbucket.org" title="Bitbucket"><img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" alt="Bitbucket" width="48" height="48" /></a>
+<a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" width="48" height="48" /></a>
+<a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" width="48" height="48" /></a>
+<a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" alt="IntelliJ IDEA" width="48" height="48" /></a>
+<a href="https://www.eclipse.org" title="Eclipse"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" alt="Eclipse" width="48" height="48" /></a>
 </div>
 
 <br>
