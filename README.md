@@ -1,17 +1,13 @@
+<div align="center">
+
 # Kevin Quispe Rojas
 
 **Backend Developer** · Piura, Perú
 
-Desarrollador backend con más de 7 años de experiencia en banca y seguros. Construyo APIs y microservicios con Java y Spring, y también trabajo con Python, JavaScript y Angular.
+Desarrollador backend con más de 7 años de experiencia en banca y seguros.  
+Construyo APIs y microservicios con Java y Spring, y también trabajo con Python, JavaScript y Angular.
 
-[![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/kquisperojas)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://github.com/kquisperojas)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/kquisperojas)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/kquisperojas)
-[![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)](https://github.com/kquisperojas)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/kquisperojas)
-[![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://github.com/kquisperojas)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://github.com/kquisperojas)
+</div>
 
 ## Sobre mí
 
@@ -23,41 +19,36 @@ Me considero una persona responsable y analítica, con facilidad para trabajar e
 
 ## Tecnologías
 
-### Lenguajes
+<div align="center">
 
-Java · JavaScript · Python
+![Lenguajes y frameworks](https://skillicons.dev/icons?i=java,spring,hibernate,python,django,javascript,nodejs,angular&perline=8&theme=dark)
 
-### Frameworks y librerías
+![Frontend, móvil y datos](https://skillicons.dev/icons?i=html,css,bootstrap,android,mysql,postgresql,mongodb&perline=7&theme=dark)
 
-Spring Boot · Hibernate · Spring WebFlux · RxJava · Django · Node.js · Angular
+![Nube, DevOps y editores](https://skillicons.dev/icons?i=azure,aws,grafana,git,github,gitlab,bitbucket,jenkins,vscode,idea,eclipse&perline=11&theme=dark)
 
-### Frontend
+</div>
 
-HTML5 · CSS · Bootstrap · Angular · JavaScript
+| Área | Stack |
+| --- | --- |
+| Reactivo | Spring WebFlux · RxJava |
+| Servidores | Apache Tomcat · WildFly · Open Liberty |
+| Datos | SQL Server · MySQL · PostgreSQL · MongoDB |
+| Calidad y observabilidad | SonarQube · Fortify · Dynatrace · Grafana |
+| Metodologías | Scrum · Agile · RUP · UML |
+| Editores | IntelliJ IDEA · Eclipse · NetBeans · Visual Studio Code |
 
-### Bases de datos
+## Actividad
 
-SQL Server · MySQL · PostgreSQL · MongoDB
+<div align="center">
 
-### Servidores
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=kquisperojas&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_radius=12)
 
-Apache Tomcat · WildFly · Open Liberty
+![Racha de contribuciones](https://streak-stats.demolab.com?user=kquisperojas&hide_border=true&border_radius=12&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E)
 
-### Nube, observabilidad y calidad
+![Gráfico de actividad](https://github-readme-activity-graph.vercel.app/graph?username=kquisperojas&bg_color=0d1117&color=8b949e&line=58a6ff&point=c9d1d9&area=true&hide_border=true&radius=12)
 
-Azure · AWS · Dynatrace · Grafana · SonarQube · Fortify
-
-### DevOps y repositorios
-
-Git · GitHub · GitLab · Bitbucket · Jenkins
-
-### Metodologías
-
-Scrum · Agile · RUP · UML
-
-### Otros
-
-Android · IntelliJ IDEA · Eclipse · NetBeans · Visual Studio Code
+</div>
 
 ## Proyectos
 
@@ -86,7 +77,12 @@ Interfaces web publicadas en GitHub.
 
 ## Contacto
 
-- Piura, Perú
-- Correo: [kquispe07@gmail.com](mailto:kquispe07@gmail.com)
-- LinkedIn: [kquisperojas](https://www.linkedin.com/in/kquisperojas/)
-- GitHub: [@kquisperojas](https://github.com/kquisperojas)
+<div align="center">
+
+[![Correo](https://img.shields.io/badge/kquispe07@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kquispe07@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kquisperojas/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kquisperojas)
+
+Piura, Perú
+
+</div>
