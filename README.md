@@ -24,16 +24,16 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 
 <table width="100%">
   <tr>
-    <th align="left" width="50%"><img src="https://img.shields.io/badge/Título-000000?style=for-the-badge" alt="Título" /></th>
-    <th align="left" width="50%"><img src="https://img.shields.io/badge/Universidad-000000?style=for-the-badge" alt="Universidad" /></th>
+    <th width="48%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Título</font></th>
+    <th width="52%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Universidad</font></th>
   </tr>
   <tr>
-    <td>Maestría en Ingeniería de Software</td>
-    <td>Universidad Internacional de La Rioja (UNIR)</td>
+    <td align="center"><b>Maestría en Ingeniería de Software</b></td>
+    <td align="center">Universidad Internacional de La Rioja (UNIR)</td>
   </tr>
   <tr>
-    <td>Ingeniería Informática</td>
-    <td>Universidad Nacional de Piura (UNP)</td>
+    <td align="center"><b>Ingeniería Informática</b></td>
+    <td align="center">Universidad Nacional de Piura (UNP)</td>
   </tr>
 </table>
 
@@ -72,58 +72,112 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 
 <table width="100%">
   <tr>
-    <th align="left" width="30%"><img src="https://img.shields.io/badge/Área-000000?style=for-the-badge" alt="Área" /></th>
-    <th align="left" width="70%"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
+    <th width="28%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Área</font></th>
+    <th width="72%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
   </tr>
   <tr>
-    <td><b>Lenguajes</b></td>
-    <td>Java · Python · JavaScript</td>
+    <td align="center"><img src="https://img.shields.io/badge/Lenguajes-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Lenguajes" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
   </tr>
   <tr>
-    <td><b>Frameworks y librerías</b></td>
-    <td>Spring Boot · Hibernate · WebFlux · RxJava · Django · Node.js · Angular</td>
+    <td align="center"><img src="https://img.shields.io/badge/Frameworks-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Frameworks" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
+      <img src="https://img.shields.io/badge/WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="WebFlux" />
+      <img src="https://img.shields.io/badge/RxJava-B7178C?style=flat-square" alt="RxJava" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+    </td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
-    <td>HTML5 · CSS · Bootstrap</td>
+    <td align="center"><img src="https://img.shields.io/badge/Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+    </td>
   </tr>
   <tr>
-    <td><b>Móvil</b></td>
-    <td>Android</td>
+    <td align="center"><img src="https://img.shields.io/badge/Móvil-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Móvil" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+    </td>
   </tr>
   <tr>
-    <td><b>Bases de datos</b></td>
-    <td>SQL Server · MySQL · PostgreSQL · MongoDB</td>
+    <td align="center"><img src="https://img.shields.io/badge/Bases_de_datos-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Bases de datos" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+    </td>
   </tr>
   <tr>
-    <td><b>Servidores de aplicaciones</b></td>
-    <td>Apache Tomcat · WildFly · Open Liberty</td>
+    <td align="center"><img src="https://img.shields.io/badge/Servidores-D22128?style=for-the-badge&logo=apachetomcat&logoColor=white" alt="Servidores" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" />
+      <img src="https://img.shields.io/badge/WildFly-1A1A1A?style=flat-square" alt="WildFly" />
+      <img src="https://img.shields.io/badge/Open_Liberty-253C7B?style=flat-square" alt="Open Liberty" />
+    </td>
   </tr>
   <tr>
-    <td><b>Nube y CI/CD</b></td>
-    <td>Azure · AWS · Jenkins</td>
+    <td align="center"><img src="https://img.shields.io/badge/Nube_y_CI/CD-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Nube y CI/CD" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+    </td>
   </tr>
   <tr>
-    <td><b>Calidad y monitoreo</b></td>
-    <td>SonarQube · Fortify · Dynatrace · Grafana</td>
+    <td align="center"><img src="https://img.shields.io/badge/Calidad-4B32C3?style=for-the-badge&logo=sonarqube&logoColor=white" alt="Calidad" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
+      <img src="https://img.shields.io/badge/Fortify-E74C3C?style=flat-square" alt="Fortify" />
+      <img src="https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white" alt="Dynatrace" />
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+    </td>
   </tr>
   <tr>
-    <td><b>Control de versiones</b></td>
-    <td>Git · GitHub · GitLab · Bitbucket</td>
+    <td align="center"><img src="https://img.shields.io/badge/Versionado-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Versionado" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" />
+      <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket" />
+    </td>
   </tr>
   <tr>
-    <td><b>IDEs</b></td>
-    <td>IntelliJ IDEA · Eclipse · NetBeans · Visual Studio Code</td>
+    <td align="center"><img src="https://img.shields.io/badge/IDEs-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IDEs" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+      <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse" />
+      <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white" alt="NetBeans" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+    </td>
   </tr>
   <tr>
-    <td><b>Modelado</b></td>
-    <td>UML</td>
+    <td align="center"><img src="https://img.shields.io/badge/Modelado-455A64?style=for-the-badge" alt="Modelado" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/UML-455A64?style=flat-square" alt="UML" />
+    </td>
   </tr>
 </table>
 
 ## Metodologías
 
-Scrum · Agile · RUP
+<div align="center">
+
+![Scrum](https://img.shields.io/badge/Scrum-009688?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-0288D1?style=for-the-badge)
+![RUP](https://img.shields.io/badge/RUP-5C6BC0?style=for-the-badge)
+
+</div>
 
 ## Habilidades personales
 
@@ -149,12 +203,12 @@ Servicios y APIs con Java y Spring.
 
 <table width="100%">
   <tr>
-    <th align="left" width="24%"><img src="https://img.shields.io/badge/Proyecto-000000?style=for-the-badge" alt="Proyecto" /></th>
-    <th align="left" width="46%"><img src="https://img.shields.io/badge/Descripción-000000?style=for-the-badge" alt="Descripción" /></th>
-    <th align="left" width="30%"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
+    <th width="22%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Proyecto</font></th>
+    <th width="48%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Descripción</font></th>
+    <th width="30%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/exchanger">Exchanger</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/exchanger">Exchanger</a></b></td>
     <td>API de tipo de cambio con persistencia en memoria</td>
     <td>
       <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
@@ -164,7 +218,7 @@ Servicios y APIs con Java y Spring.
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/api-bs-account">API BS Account</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/api-bs-account">API BS Account</a></b></td>
     <td>CRUD de cuentas</td>
     <td>
       <img src="https://img.shields.io/badge/Java_21-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -172,7 +226,7 @@ Servicios y APIs con Java y Spring.
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/webflux-crud-java21">WebFlux CRUD</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/webflux-crud-java21">WebFlux CRUD</a></b></td>
     <td>CRUD básico con modelo reactivo</td>
     <td>
       <img src="https://img.shields.io/badge/Java_21-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
@@ -180,14 +234,14 @@ Servicios y APIs con Java y Spring.
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/inventario-api">Inventario API</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/inventario-api">Inventario API</a></b></td>
     <td>API de inventario</td>
     <td>
       <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/ms-sublimad-backend">SublimaD Backend</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/ms-sublimad-backend">SublimaD Backend</a></b></td>
     <td>Microservicio backend de la tienda de productos personalizados</td>
     <td>
       <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -202,12 +256,12 @@ Interfaces web publicadas en GitHub.
 
 <table width="100%">
   <tr>
-    <th align="left" width="24%"><img src="https://img.shields.io/badge/Proyecto-000000?style=for-the-badge" alt="Proyecto" /></th>
-    <th align="left" width="46%"><img src="https://img.shields.io/badge/Descripción-000000?style=for-the-badge" alt="Descripción" /></th>
-    <th align="left" width="30%"><img src="https://img.shields.io/badge/Stack-000000?style=for-the-badge" alt="Stack" /></th>
+    <th width="22%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Proyecto</font></th>
+    <th width="48%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Descripción</font></th>
+    <th width="30%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/ms-sublimad-frontend">SublimaD</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/ms-sublimad-frontend">SublimaD</a></b></td>
     <td>Tienda de productos personalizados (polos, gorras y tazas) con catálogo y panel de administración</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
@@ -217,14 +271,14 @@ Interfaces web publicadas en GitHub.
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/sublimad">SublimaD — primer despliegue</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/sublimad">SublimaD — primer despliegue</a></b></td>
     <td>Primera versión publicada de la tienda</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/frontend_lavatucarro">Lava tu carro</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/frontend_lavatucarro">Lava tu carro</a></b></td>
     <td>Búsqueda de servicios de car wash en la ciudad sobre Google Maps</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
@@ -232,7 +286,7 @@ Interfaces web publicadas en GitHub.
     </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/kquisperojas/ejemplo_deploy">Ejemplo de deploy</a></b></td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/ejemplo_deploy">Ejemplo de deploy</a></b></td>
     <td>Práctica de publicación con GitHub</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
