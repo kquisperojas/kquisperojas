@@ -5,15 +5,11 @@
 **Desarrollador Backend** · Banca y Seguros · +7 años de experiencia  
 Piura, Perú
 
-Ingeniero Informático con maestría en Ingeniería de Software, especializado en el desarrollo de servicios backend robustos, seguros y escalables para el sector financiero y de seguros.
-
 </div>
 
 ## Sobre mí
 
-Me enfoco en entregar software de calidad, bien probado y fácil de mantener, trabajando en equipos ágiles.
-
-Soy responsable y analítico, con facilidad para trabajar en equipo y con una visión constante de mejora personal y profesional.
+Ingeniero Informático con maestría en Ingeniería de Software, especializado en el desarrollo de servicios backend robustos, seguros y escalables para el sector financiero y de seguros. Me enfoco en entregar software de calidad, bien probado y fácil de mantener, trabajando en equipos ágiles.
 
 ## Qué hago
 
@@ -123,11 +119,15 @@ Soy responsable y analítico, con facilidad para trabajar en equipo y con una vi
     <td><b>Modelado</b></td>
     <td>UML</td>
   </tr>
-  <tr>
-    <td><b>Metodologías</b></td>
-    <td>Scrum · Agile · RUP</td>
-  </tr>
 </table>
+
+## Metodologías
+
+Scrum · Agile · RUP
+
+## Habilidades personales
+
+Responsable, analítico, con facilidad para trabajar en equipo y con una visión constante de mejora personal y profesional.
 
 ## Actividad
 
