@@ -130,7 +130,7 @@ Ingeniero Informático con maestría en Ingeniería de Software, especializado e
 
 ### Backend
 
-Servicios y APIs con Java y Spring.
+Servicios y APIs con Java, Spring, Laravel y Django.
 
 <table width="100%">
   <tr>
@@ -140,7 +140,7 @@ Servicios y APIs con Java y Spring.
   </tr>
   <tr>
     <td align="center"><b><a href="https://github.com/kquisperojas/exchanger">Exchanger</a></b></td>
-    <td>API de tipo de cambio con persistencia en memoria</td>
+    <td>API de tipo de cambio con reactividad WebFlux y persistencia en H2</td>
     <td>
       <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -150,7 +150,7 @@ Servicios y APIs con Java y Spring.
   </tr>
   <tr>
     <td align="center"><b><a href="https://github.com/kquisperojas/api-bs-account">API BS Account</a></b></td>
-    <td>CRUD de cuentas</td>
+    <td>CRUD de cuentas con Java 21 y Spring Boot 3.4</td>
     <td>
       <img src="https://img.shields.io/badge/Java_21-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
       <img src="https://img.shields.io/badge/Spring_Boot_3.4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3.4" />
@@ -177,6 +177,63 @@ Servicios y APIs con Java y Spring.
     <td>
       <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/api-resfull-crud">API REST CRUD</a></b></td>
+    <td>API REST CRUD con JPA y MySQL</td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/JPA-6DB33F?style=flat-square&logo=hibernate&logoColor=white" alt="JPA" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/apiresfull-get-product-mysql">API Productos MySQL</a></b></td>
+    <td>Lista productos desde base de datos MySQL</td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/App-JavaSpring-basic">Java Spring Basic</a></b></td>
+    <td>Aplicación básica con Java Spring</td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/api-android">API Android Geektic</a></b></td>
+    <td>API Laravel para consumo desde app Android</td>
+    <td>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel_5.x-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-market">App Market</a></b></td>
+    <td>Registro de productos con Laravel 5.2</td>
+    <td>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel_5.2-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 5.2" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-book-laravel">App Book Laravel</a></b></td>
+    <td>Agenda de contactos con Laravel 5.2</td>
+    <td>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel_5.2-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 5.2" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-refugio-django">Refugio Django</a></b></td>
+    <td>Registro de mascotas con Django 1.11</td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Django_1.11-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
     </td>
   </tr>
 </table>
@@ -217,10 +274,100 @@ Interfaces web publicadas en GitHub.
     </td>
   </tr>
   <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/App-BackBone-JQuery-Mobile">BackBone jQuery Mobile</a></b></td>
+    <td>Aplicación móvil web con Backbone.js y jQuery Mobile</td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      <img src="https://img.shields.io/badge/Backbone.js-0071B5?style=flat-square&logo=backbonedotjs&logoColor=white" alt="Backbone.js" />
+      <img src="https://img.shields.io/badge/jQuery_Mobile-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery Mobile" />
+    </td>
+  </tr>
+  <tr>
     <td align="center"><b><a href="https://github.com/kquisperojas/ejemplo_deploy">Ejemplo de deploy</a></b></td>
     <td>Práctica de publicación con GitHub</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+    </td>
+  </tr>
+</table>
+
+### Android
+
+Aplicaciones nativas en Android 5.x.
+
+<table width="100%">
+  <tr>
+    <th width="22%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Proyecto</font></th>
+    <th width="48%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Descripción</font></th>
+    <th width="30%" align="center" bgcolor="#1F6FEB"><font color="#FFFFFF">Stack</font></th>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/AppPiuraServices">App Piura Services</a></b></td>
+    <td>App móvil con geolocalización y backend Laravel 5.4</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.x-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Laravel_5.4-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-boton-ayuda">Botón de ayuda</a></b></td>
+    <td>App de asistencia en Android 5.1 con backend Laravel 5.4</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.1-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Laravel_5.4-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-conexion-remota">Conexión remota</a></b></td>
+    <td>CRUD en Android 5.1 con MySQL y PHP</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.1-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-android-geektic">Android Geektic</a></b></td>
+    <td>App Android 5.1 con peticiones online</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.1-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-gps-geolocation">GPS Geolocation</a></b></td>
+    <td>Ubicación GPS y dirección exacta</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/GPS-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="GPS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-alquiler">App Alquiler</a></b></td>
+    <td>Primera app en Android 5.1 Lollipop para gestión de alquiler</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.1-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-trivia">App Trivia</a></b></td>
+    <td>Juego de trivia en Android 5.0</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android_5.0-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-juego-android">Juego Android</a></b></td>
+    <td>Juego básico nativo en Android</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
     </td>
   </tr>
 </table>
