@@ -180,6 +180,22 @@ Servicios y APIs con Java, Spring, Laravel y Django.
     </td>
   </tr>
   <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/piuraservicesbackend">Piura Services Backend</a></b></td>
+    <td>Backend oficial Laravel 5.4 para la app PiuraServices (Android 5.1)</td>
+    <td>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel_5.4-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 5.4" />
+      <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/backend-cajeros-piura">Backend Cajeros Piura</a></b></td>
+    <td>Backend de cajeros / puntos de atención en Piura</td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+    </td>
+  </tr>
+  <tr>
     <td align="center"><b><a href="https://github.com/kquisperojas/api-resfull-crud">API REST CRUD</a></b></td>
     <td>API REST CRUD con JPA y MySQL</td>
     <td>
@@ -283,10 +299,17 @@ Interfaces web publicadas en GitHub.
     </td>
   </tr>
   <tr>
-    <td align="center"><b><a href="https://github.com/kquisperojas/ejemplo_deploy">Ejemplo de deploy</a></b></td>
-    <td>Práctica de publicación con GitHub</td>
+    <td align="center"><b><a href="https://github.com/kquisperojas/controlalmacen.net">Control Almacén</a></b></td>
+    <td>Aplicación web para control de almacén</td>
     <td>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/ejemplo">Ejemplo</a></b></td>
+    <td>Repositorio de ejemplo</td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
     </td>
   </tr>
 </table>
@@ -308,6 +331,15 @@ Aplicaciones nativas en Android 5.x.
       <img src="https://img.shields.io/badge/Android_5.x-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Laravel_5.4-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/kquisperojas/app-android-codeqr">App Code QR</a></b></td>
+    <td>Aplicación Android para lectura / generación de códigos QR</td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/QR-000000?style=flat-square" alt="QR" />
     </td>
   </tr>
   <tr>
